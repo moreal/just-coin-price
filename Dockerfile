@@ -1,4 +1,4 @@
-FROM rust:1.85.0 AS builder
+FROM rust:1.92.0-bookworm AS builder
 
 WORKDIR /usr/src/app
 
